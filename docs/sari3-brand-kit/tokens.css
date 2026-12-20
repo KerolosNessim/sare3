@@ -1,0 +1,36 @@
+/* Sari3 (سريع) brand tokens — approved 2026-12-20 */
+@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap');
+
+:root{
+  /* core palette (team-approved, do not change) */
+  --brand-night:#0A0C09;    /* page background */
+  --brand-surface:#1B1F1A;  /* cards, sections */
+  --brand-olive:#2D3F0E;    /* highlight bands, borders, hover, mark on light */
+  --brand-lime:#8CB31D;     /* accent: CTA, links, key numbers, mark on dark */
+
+  /* text */
+  --text-light:#F3F5EE;     /* main text on dark */
+  --text-muted:#A9B0A3;     /* secondary text on dark */
+  --text-on-lime:#0A0C09;   /* text on lime buttons */
+  --base-white:#FFFFFF;     /* light documents only */
+
+  /* type */
+  --font-display:'Aref Ruqaa', serif;                      /* logo-style headlines, >=36px only */
+  --font-body:'IBM Plex Sans Arabic', Tahoma, sans-serif;  /* everything else */
+
+  /* shape & spacing */
+  --radius:16px; --radius-sm:10px; --radius-pill:999px;
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-6:24px; --space-8:32px; --space-12:48px; --space-16:64px; --space-24:96px;
+  --container:1200px;
+}
+
+html{direction:rtl}
+body{margin:0;background:var(--brand-night);color:var(--text-light);font:400 16px/1.7 var(--font-body)}
+.display{font-family:var(--font-display);font-weight:700;line-height:1.25}
+a{color:var(--brand-lime)}
+.btn-primary{background:var(--brand-lime);color:var(--text-on-lime);font-weight:700;border-radius:12px;padding:12px 22px;border:0}
+.btn-primary:hover{background:#9CC624}
+.btn-secondary{background:transparent;color:var(--text-light);border:1.5px solid var(--brand-olive);border-radius:12px;padding:11px 20px;font-weight:600}
+.btn-secondary:hover{border-color:var(--brand-lime)}
+.card{background:var(--brand-surface);border:1px solid rgba(140,179,29,.12);border-radius:var(--radius);padding:var(--space-6)}
+:focus-visible{outline:3px solid var(--brand-lime);outline-offset:2px}
