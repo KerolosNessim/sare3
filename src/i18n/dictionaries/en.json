@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "title": "Sari3 | Digital solutions that finish your repetitive work",
+    "description": "A full stack team: web, mobile, smart chatbots and automation. We give you your time back, with fixed-price packages."
+  },
+  "nav": {
+    "services": "Services",
+    "pricing": "Pricing",
+    "work": "Our work",
+    "contact": "Contact",
+    "switchLabel": "العربية"
+  },
+  "hero": {
+    "title": "Repetitive work? We finish it.",
+    "subtitle": "We turn time-consuming tasks into digital solutions that run on their own, so your time goes to growing your business.",
+    "primary": "Book a free call",
+    "secondary": "See our work"
+  }
+}
