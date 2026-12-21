@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { Reveal } from "@/components/motion/reveal";
@@ -45,7 +46,7 @@ export function WorkSection({ content }: { content: LandingContent }) {
           })}
         </div>
 
-        <div id="work" className="mt-12 grid gap-4 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
+        <div id="work" className="mt-12 grid gap-4 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">
           <Reveal>
             <div className="dot-grid relative flex aspect-square w-full items-center justify-center rounded-full border border-olive bg-night">
               <a
@@ -68,27 +69,51 @@ export function WorkSection({ content }: { content: LandingContent }) {
                   animate={{ opacity: 1, scale: 1 }}
                   exit={reduce ? { opacity: 0 } : { opacity: 0, scale: 0.96 }}
                   transition={{ duration: 0.26, ease }}
-                  className="group flex flex-col justify-between rounded-card border border-olive/60 bg-night p-5 transition-colors hover:border-lime/60"
+                  className="group flex flex-col overflow-hidden rounded-card border border-olive/60 bg-night transition-colors hover:border-lime/60"
                 >
-                  <div className="flex items-center justify-between text-[12px] font-semibold text-muted">
-                    <span>{item.client}</span>
-                    <span>{item.year}</span>
+                  <div className="relative aspect-[16/10] w-full overflow-hidden bg-surface">
+                    <Image
+                      src={item.image}
+                      alt={item.alt}
+                      fill
+                      unoptimized
+                      sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 90vw"
+                      className="object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+                    />
                   </div>
-                  <h3 className="mt-6 text-[19px] font-bold">{item.title}</h3>
-                  <span
-                    aria-hidden
-                    className="mt-6 flex h-10 w-10 shrink-0 self-start aspect-square items-center justify-center rounded-full border border-olive text-ink transition-colors group-hover:border-lime group-hover:bg-lime group-hover:text-on-lime"
-                  >
-                    <svg viewBox="0 0 24 24" fill="none" className="h-4 w-4 rtl:rotate-180">
-                      <path
-                        d="M5 12h14M13 6l6 6-6 6"
-                        stroke="currentColor"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                    </svg>
-                  </span>
+
+                  <div className="flex flex-1 flex-col p-5">
+                    <div className="flex items-center justify-between text-[12px] font-semibold text-muted">
+                      <span>{item.client}</span>
+                      <span>{item.year}</span>
+                    </div>
+                    <h3 className="mt-3 text-[19px] font-bold">{item.title}</h3>
+                    <p className="mt-2 text-[14px] leading-[1.7] text-muted">{item.desc}</p>
+                    <ul className="mt-4 flex flex-wrap gap-2">
+                      {item.tags.map((tag) => (
+                        <li
+                          key={tag}
+                          className="rounded-pill border border-olive/70 px-2.5 py-1 text-[12px] font-semibold text-muted"
+                        >
+                          {tag}
+                        </li>
+                      ))}
+                    </ul>
+                    <span
+                      aria-hidden
+                      className="mt-5 flex h-10 w-10 shrink-0 self-start items-center justify-center rounded-full border border-olive text-ink transition-colors group-hover:border-lime group-hover:bg-lime group-hover:text-on-lime"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" className="h-4 w-4 rtl:rotate-180">
+                        <path
+                          d="M5 12h14M13 6l6 6-6 6"
+                          stroke="currentColor"
+                          strokeWidth="2"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                        />
+                      </svg>
+                    </span>
+                  </div>
                 </motion.a>
               ))}
             </AnimatePresence>
