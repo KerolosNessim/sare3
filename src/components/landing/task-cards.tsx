@@ -25,7 +25,7 @@ export function TaskCards({ dict }: { dict: Dictionary }) {
               </div>
               <span
                 aria-hidden
-                className="mt-7 flex h-10 w-10 items-center justify-center rounded-full border border-olive text-ink"
+                className="mt-7 flex h-10 w-10 shrink-0 self-start aspect-square items-center justify-center rounded-full border border-olive text-ink"
               >
                 <svg viewBox="0 0 24 24" fill="none" className="h-4 w-4 rtl:rotate-180">
                   <path

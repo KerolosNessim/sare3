@@ -78,7 +78,7 @@ export function WorkSection({ dict }: { dict: Dictionary }) {
                 </div>
                 <span
                   aria-hidden
-                  className="mt-8 flex h-11 w-11 items-center justify-center rounded-full border border-olive text-ink transition-colors group-hover:border-lime group-hover:bg-lime group-hover:text-night"
+                  className="mt-8 flex h-11 w-11 shrink-0 self-start aspect-square items-center justify-center rounded-full border border-olive text-ink transition-colors group-hover:border-lime group-hover:bg-lime group-hover:text-night"
                 >
                   <svg viewBox="0 0 24 24" fill="none" className="h-4 w-4 rtl:rotate-180">
                     <path
