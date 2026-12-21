@@ -5,15 +5,183 @@
   },
   "nav": {
     "services": "Services",
-    "pricing": "Pricing",
-    "work": "Our work",
+    "work": "What we build",
+    "how": "How we work",
+    "faq": "FAQ",
     "contact": "Contact",
+    "start": "Get started",
+    "menu": "Menu",
     "switchLabel": "العربية"
   },
   "hero": {
     "title": "Repetitive work? We finish it.",
     "subtitle": "We turn time-consuming tasks into digital solutions that run on their own, so your time goes to growing your business.",
     "primary": "Book a free call",
-    "secondary": "See our work"
+    "secondary": "See what we build",
+    "exampleLabel": "An example of what we do",
+    "before": "4 hours",
+    "after": "5 minutes",
+    "afterLabel": "Work that finishes on its own, without you chasing it",
+    "packagesTitle": "Fixed-price packages",
+    "packagesNote": "Or a custom quote built around your case.",
+    "scroll": "See what we build"
+  },
+  "strip": {
+    "label": "We build:",
+    "items": [
+      "Web",
+      "Mobile",
+      "Smart chatbots",
+      "Automation",
+      "Creator tools"
+    ]
+  },
+  "value": {
+    "title": "We finish it, you grow",
+    "body": "A full stack team working across Egypt and the Arab world: web, mobile, AI, automation and RAG. We turn time-consuming work into digital solutions that run on their own.",
+    "stepsLabel": "How we work",
+    "steps": [
+      "Understand",
+      "Build",
+      "Deliver"
+    ],
+    "panelTitle": "We give you your time back",
+    "panelNote": "That is the brand promise: your time goes to growing the business, not to repetitive work."
+  },
+  "work": {
+    "eyebrow": "Services",
+    "title": "What we build",
+    "body": "Five kinds of work, each one taking a chunk of repetitive work off you.",
+    "filters": [
+      {
+        "key": "all",
+        "label": "All services"
+      },
+      {
+        "key": "web",
+        "label": "Web & mobile"
+      },
+      {
+        "key": "ai",
+        "label": "AI & automation"
+      },
+      {
+        "key": "content",
+        "label": "Creator tools"
+      }
+    ],
+    "items": [
+      {
+        "group": "web",
+        "tag": "Web",
+        "title": "Websites & dashboards",
+        "body": "A Next.js site and a dashboard that runs your work from one place."
+      },
+      {
+        "group": "web",
+        "tag": "Mobile",
+        "title": "Mobile apps",
+        "body": "An iOS and Android app for your business, ready for the store."
+      },
+      {
+        "group": "ai",
+        "tag": "AI",
+        "title": "Smart chatbots",
+        "body": "A bot that answers from your own data (RAG), not generic replies."
+      },
+      {
+        "group": "ai",
+        "tag": "Automation",
+        "title": "Automating repetitive work",
+        "body": "Reports, follow-ups and replies that run without you opening them."
+      },
+      {
+        "group": "content",
+        "tag": "Content",
+        "title": "Creator tools",
+        "body": "Tools that prepare and organise content instead of manual work."
+      }
+    ]
+  },
+  "statement": {
+    "quote": "We give you your time back",
+    "note": "That is the brand promise: we turn time-consuming work into a digital solution that runs on its own, while you grow.",
+    "signature": "Sari3",
+    "role": "A full stack team · Egypt and the Arab world"
+  },
+  "faq": {
+    "title": "Questions",
+    "body": "The things people ask before we start. If yours is not here, book a call and we will answer it.",
+    "primary": "Book a free call",
+    "secondary": "See services",
+    "items": [
+      {
+        "q": "What exactly do you do?",
+        "a": "Five kinds of work: web, mobile, smart chatbots with RAG, automation, and tools for content creators."
+      },
+      {
+        "q": "Who do you work with?",
+        "a": "Small companies and content creators, in Egypt and the Arab world."
+      },
+      {
+        "q": "How does pricing work?",
+        "a": "Fixed-price packages, or a custom quote for your case. We price after we understand the work."
+      },
+      {
+        "q": "How do you work?",
+        "a": "Three steps: understand, build, deliver. You know where you are at each step."
+      }
+    ]
+  },
+  "cards": {
+    "title": "Work that eats your time",
+    "body": "Examples of repetitive work, and how Sari3 removes it.",
+    "items": [
+      {
+        "title": "Answering customers",
+        "body": "A chatbot that answers from your own data instead of manual replies."
+      },
+      {
+        "title": "Reports & follow-up",
+        "body": "Automation that pulls the numbers and puts them together, so you just read."
+      },
+      {
+        "title": "Preparing content",
+        "body": "Tools that organise ideas and publishing instead of manual work."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to work with us?",
+    "body": "Book a free call, we look at your work and tell you what can run on its own.",
+    "primary": "Book a free call"
+  },
+  "footer": {
+    "tagline": "A full stack team turning time-consuming work into digital solutions that run on their own.",
+    "navTitle": "Site",
+    "links": [
+      {
+        "href": "#services",
+        "label": "Services"
+      },
+      {
+        "href": "#how",
+        "label": "How we work"
+      },
+      {
+        "href": "#faq",
+        "label": "FAQ"
+      },
+      {
+        "href": "#contact",
+        "label": "Contact"
+      }
+    ],
+    "servicesTitle": "Services",
+    "socials": [
+      "Facebook",
+      "WhatsApp"
+    ],
+    "rights": "© 2026 Sari3"
   }
 }
