@@ -26,13 +26,13 @@ export function ValueBand({ content }: { content: LandingContent }) {
       <div className="mt-12 grid gap-4 lg:grid-cols-2">
         <Reveal delay={0.05}>
           <div className="dot-grid flex h-full min-h-[260px] flex-col justify-between rounded-card bg-ink p-7 text-night">
-            <p className="text-[13px] font-semibold tracking-wide text-night/60">{value.panel.label}</p>
+            <p className="text-[13px] font-semibold tracking-wide text-on-lime/60">{value.panel.label}</p>
             <div className="flex items-center justify-between gap-6">
               <p className="font-display text-[26px] leading-tight font-bold">{value.panel.cta}</p>
               <button
                 type="button"
                 aria-label={value.panel.cta}
-                className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-lime text-night transition-colors hover:bg-lime-hover"
+                className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-lime text-on-lime transition-colors hover:bg-lime-hover"
               >
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden className="h-5 w-5 rtl:rotate-180">
                   <path d="M8 5v14l11-7z" />
@@ -53,7 +53,7 @@ export function ValueBand({ content }: { content: LandingContent }) {
         <Reveal delay={0.12}>
           <div className="flex h-full min-h-[260px] flex-col justify-between rounded-card border border-olive/60 bg-surface p-7">
             <div>
-              <p dir="ltr" className="text-[42px] font-bold whitespace-nowrap text-lime">{value.stat.value}</p>
+              <p dir="ltr" className="text-[42px] font-bold whitespace-nowrap text-lime-ink">{value.stat.value}</p>
               <p className="mt-1 text-[14px] text-muted">{value.stat.label}</p>
             </div>
             <div className="mt-8 flex items-center gap-2">

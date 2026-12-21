@@ -28,6 +28,7 @@ export const landing = {
       menu: "القائمة",
       switchLabel: "English",
     },
+    theme: { label: "الوضع", toLight: "الوضع الفاتح", toDark: "الوضع الغامق" },
     hero: {
       // [placeholder] the three headline lines are the design's three-line headline
       titleLines: ["شغلك المتكرر؟", "إحنا نخلّصه", "وإنت بتكبر"],
@@ -158,6 +159,7 @@ export const landing = {
       menu: "Menu",
       switchLabel: "العربية",
     },
+    theme: { label: "Theme", toLight: "Light mode", toDark: "Dark mode" },
     hero: {
       titleLines: ["Repetitive work?", "We finish it", "while you grow"],
       subtitle:

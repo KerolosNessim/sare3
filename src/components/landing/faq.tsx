@@ -21,13 +21,13 @@ export function Faq({ content }: { content: LandingContent }) {
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <a
               href="#contact"
-              className="inline-flex items-center rounded-btn bg-lime px-5 py-3 text-[15px] font-bold text-night transition-colors hover:bg-lime-hover"
+              className="inline-flex items-center rounded-btn bg-lime px-5 py-3 text-[15px] font-bold text-on-lime transition-colors hover:bg-lime-hover"
             >
               {faq.primary}
             </a>
             <a
               href="#work"
-              className="inline-flex items-center rounded-btn border border-olive px-5 py-3 text-[15px] font-semibold text-ink transition-colors hover:border-lime hover:text-lime"
+              className="inline-flex items-center rounded-btn border border-olive px-5 py-3 text-[15px] font-semibold text-ink transition-colors hover:border-lime hover:text-lime-ink"
             >
               {faq.secondary}
             </a>
@@ -50,7 +50,7 @@ export function Faq({ content }: { content: LandingContent }) {
                     <span
                       aria-hidden
                       className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full border transition-colors ${
-                        isOpen ? "border-lime bg-lime text-night" : "border-olive text-ink"
+                        isOpen ? "border-lime bg-lime text-on-lime" : "border-olive text-ink"
                       }`}
                     >
                       <svg viewBox="0 0 24 24" fill="none" className="h-3.5 w-3.5">

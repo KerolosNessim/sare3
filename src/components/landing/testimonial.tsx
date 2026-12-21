@@ -27,7 +27,7 @@ export function Testimonial({ content }: { content: LandingContent }) {
             <button
               type="button"
               aria-label="prev"
-              className="flex h-10 w-10 items-center justify-center rounded-full border border-olive text-ink transition-colors hover:border-lime hover:text-lime"
+              className="flex h-10 w-10 items-center justify-center rounded-full border border-olive text-ink transition-colors hover:border-lime hover:text-lime-ink"
             >
               <svg viewBox="0 0 24 24" fill="none" className="h-4 w-4 rotate-180 rtl:rotate-0">
                 <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
@@ -37,7 +37,7 @@ export function Testimonial({ content }: { content: LandingContent }) {
             <button
               type="button"
               aria-label="next"
-              className="flex h-10 w-10 items-center justify-center rounded-full border border-olive text-ink transition-colors hover:border-lime hover:text-lime"
+              className="flex h-10 w-10 items-center justify-center rounded-full border border-olive text-ink transition-colors hover:border-lime hover:text-lime-ink"
             >
               <svg viewBox="0 0 24 24" fill="none" className="h-4 w-4 rtl:rotate-180">
                 <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />

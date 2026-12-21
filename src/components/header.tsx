@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { Logo } from "./logo";
+import { ThemeToggle } from "./theme-toggle";
 import type { Locale } from "@/i18n/config";
 import type { LandingContent } from "@/content/landing";
 
@@ -22,13 +23,14 @@ export function Header({ locale, content }: { locale: Locale; content: LandingCo
 
         <nav className="hidden items-center gap-8 text-[15px] font-semibold lg:flex">
           {links.map((l) => (
-            <a key={l.href} href={l.href} className="text-ink/90 transition-colors hover:text-lime">
+            <a key={l.href} href={l.href} className="text-ink/90 transition-colors hover:text-lime-ink">
               {l.label}
             </a>
           ))}
         </nav>
 
         <div className="flex items-center gap-3">
+          <ThemeToggle labels={content.theme} />
           <Link
             href={`/${other}`}
             hrefLang={other}
@@ -39,14 +41,14 @@ export function Header({ locale, content }: { locale: Locale; content: LandingCo
           </Link>
           <a
             href="#contact"
-            className="hidden rounded-pill border border-olive px-5 py-2.5 text-[14px] font-bold text-ink transition-colors hover:border-lime hover:text-lime sm:block"
+            className="hidden rounded-pill border border-olive px-5 py-2.5 text-[14px] font-bold text-ink transition-colors hover:border-lime hover:text-lime-ink sm:block"
           >
             {content.nav.start}
           </a>
           <a
             href="#contact"
             aria-label={content.nav.contact}
-            className="flex h-10 w-10 items-center justify-center rounded-full bg-lime text-night transition-colors hover:bg-lime-hover"
+            className="flex h-10 w-10 items-center justify-center rounded-full bg-lime text-on-lime transition-colors hover:bg-lime-hover"
           >
             <svg viewBox="0 0 24 24" fill="none" aria-hidden className="h-4 w-4">
               <path d="M4 6h16v12H4z" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
@@ -88,7 +90,7 @@ export function Header({ locale, content }: { locale: Locale; content: LandingCo
                   key={l.href}
                   href={l.href}
                   onClick={() => setOpen(false)}
-                  className="rounded-btn px-2 py-3 text-ink/90 hover:bg-surface hover:text-lime"
+                  className="rounded-btn px-2 py-3 text-ink/90 hover:bg-surface hover:text-lime-ink"
                 >
                   {l.label}
                 </a>

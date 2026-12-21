@@ -30,7 +30,7 @@ export function Footer({ locale, content }: { locale: Locale; content: LandingCo
               <ul className="mt-4 space-y-2.5 text-[14px] font-semibold">
                 {col.links.map((link) => (
                   <li key={link.label}>
-                    <a href={link.href} className="transition-colors hover:text-lime">
+                    <a href={link.href} className="transition-colors hover:text-lime-ink">
                       {link.label}
                     </a>
                   </li>
