@@ -53,3 +53,9 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Brand element: dot grid for technical sections (docs/BRAND.md §5). */
+@utility dot-grid {
+  background-image: radial-gradient(var(--color-olive) 1.5px, transparent 1.5px);
+  background-size: 22px 22px;
+}
