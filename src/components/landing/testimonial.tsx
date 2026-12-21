@@ -1,7 +1,8 @@
+import Image from "next/image";
 import { Reveal } from "@/components/motion/reveal";
 import type { LandingContent } from "@/content/landing";
 
-/** The template's testimonial block. Quote, name and role are placeholders. */
+/** The template's testimonial block. Quote, name, role and avatar are in the content file. */
 export function Testimonial({ content }: { content: LandingContent }) {
   const t = content.testimonial;
 
@@ -13,11 +14,15 @@ export function Testimonial({ content }: { content: LandingContent }) {
             «{t.quote}»
           </blockquote>
           <figcaption className="mt-10 flex flex-col items-center gap-3">
-            <span
-              aria-hidden
-              className="flex h-14 w-14 items-center justify-center rounded-full border border-olive bg-night text-[13px] text-muted"
-            >
-              صورة
+            <span className="relative h-16 w-16 overflow-hidden rounded-full border border-olive bg-night">
+              <Image
+                src={t.avatar}
+                alt={t.avatarAlt}
+                fill
+                unoptimized
+                sizes="64px"
+                className="object-cover"
+              />
             </span>
             <p className="text-[15px] font-bold">{t.name}</p>
             <p className="text-[13px] text-muted">{t.role}</p>

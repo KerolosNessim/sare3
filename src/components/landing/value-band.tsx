@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
 import { Reveal } from "@/components/motion/reveal";
 import type { LandingContent } from "@/content/landing";
@@ -57,16 +58,23 @@ export function ValueBand({ content }: { content: LandingContent }) {
               <p className="mt-1 text-[14px] text-muted">{value.stat.label}</p>
             </div>
             <div className="mt-8 flex items-center gap-2">
-              {Array.from({ length: value.stat.avatars }).map((_, i) => (
+              {value.stat.avatars.map((src, i) => (
                 <span
-                  key={i}
-                  aria-hidden
-                  className="flex h-10 w-10 items-center justify-center rounded-full border border-olive bg-night text-[13px] text-muted"
+                  key={src}
+                  className="relative h-10 w-10 overflow-hidden rounded-full border border-olive bg-night"
+                  style={{ marginInlineStart: i === 0 ? 0 : "-0.6rem" }}
                 >
-                  ؟
+                  <Image
+                    src={src}
+                    alt={value.stat.avatarsAlt}
+                    fill
+                    unoptimized
+                    sizes="40px"
+                    className="object-cover"
+                  />
                 </span>
               ))}
-              <span className="text-[13px] font-semibold text-muted">{value.stat.more}</span>
+              <span className="text-[13px] font-semibold text-muted ms-2">{value.stat.more}</span>
             </div>
           </div>
         </Reveal>

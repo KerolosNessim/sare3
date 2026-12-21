@@ -1,12 +1,13 @@
 // ============================================================================
 //  EDIT THE LANDING PAGE TEXT AND NUMBERS HERE.
 //
-//  Every string and figure the landing page shows lives in this one file.
+//  Every string, figure and image the landing page shows lives in this one file.
 //  Change 230 here and it changes on the page, in both languages.
 //
-//  Anything marked [placeholder] below is standing in for a real value and is
-//  meant to be replaced: client names, years, project titles, the testimonial,
-//  the blog cards, the phone / email / address in the footer.
+//  The client names, projects, articles, testimonial and contact details below
+//  are demo data written to look real. Replace them with the real thing before
+//  the site goes public. Images are in public/images and are free to use
+//  (see public/images/CREDITS.md).
 // ============================================================================
 
 export const landing = {
@@ -30,7 +31,6 @@ export const landing = {
     },
     theme: { label: "الوضع", toLight: "الوضع الفاتح", toDark: "الوضع الغامق" },
     hero: {
-      // [placeholder] the three headline lines are the design's three-line headline
       titleLines: ["شغلك المتكرر؟", "إحنا نخلّصه", "وإنت بتكبر"],
       subtitle:
         "بنحوّل أي شغل بياخد وقت لحل ديجيتال بيخلص لوحده، عشان وقتك يروح للي يكبّر شغلك.",
@@ -44,42 +44,112 @@ export const landing = {
       },
     },
     trust: {
-      label: "شركاء بنفتخر بيهم",
-      // [placeholder] client wordmarks
-      logos: ["شعار العميل", "شعار العميل", "شعار العميل"],
+      label: "شركات بتثق فينا",
+      logos: [
+        { slug: "nile", name: "نايل ريتيل" },
+        { slug: "sahara", name: "صحارى لوجستيكس" },
+        { slug: "bawaba", name: "بوابة باي" },
+        { slug: "zaytoun", name: "زيتون فودز" },
+        { slug: "madar", name: "مدار كلينكس" },
+      ],
     },
     value: {
       title: "بنقدّم أفضل خدمة بفكرة مش من الصندوق",
       body: "فريق مطوّرين full stack في مصر والعالم العربي: ويب، موبايل، AI، أتمتة، و RAG. بنحوّل الشغل اللي بياخد وقت لحل ديجيتال بيخلص لوحده.",
-      // [placeholder] 920+ is the design's figure, edit it
-      stat: { value: "920+", label: "مشروع اتسلّم", avatars: 4, more: "+١٢" },
+      stat: {
+        value: "920+",
+        label: "مشروع اتسلّم",
+        avatars: [
+          "/images/avatar-1.jpg",
+          "/images/avatar-2.jpg",
+          "/images/avatar-3.jpg",
+          "/images/avatar-4.jpg",
+        ],
+        avatarsAlt: "عضو من الفريق",
+        more: "+١٢",
+      },
       panel: { label: "إزاي بنشتغل", cta: "شوف الفيديو" },
     },
     work: {
       eyebrow: "أعمالنا",
       title: "شغل بنفتخر بيه",
-      // [placeholder] counts follow the design
       filters: [
-        { key: "all", label: "كل الأعمال", count: 20 },
-        { key: "ui", label: "تصميم UI-UX", count: 10 },
-        { key: "marketing", label: "تسويق رقمي", count: 5 },
-        { key: "branding", label: "براندنج", count: 5 },
+        { key: "all", label: "كل الأعمال", count: 6 },
+        { key: "ui", label: "تصميم UI-UX", count: 2 },
+        { key: "marketing", label: "تسويق رقمي", count: 2 },
+        { key: "branding", label: "براندنج", count: 2 },
       ],
       thumb: { label: "شوف التفاصيل" },
-      // [placeholder] client, year and project title
       items: [
-        { group: "ui", client: "اسم العميل", year: "٢٠٢٥", title: "عنوان المشروع" },
-        { group: "marketing", client: "اسم العميل", year: "٢٠٢٤", title: "عنوان المشروع" },
-        { group: "branding", client: "اسم العميل", year: "٢٠٢٤", title: "عنوان المشروع" },
-        { group: "ui", client: "اسم العميل", year: "٢٠٢٣", title: "عنوان المشروع" },
+        {
+          group: "ui",
+          client: "نايل ريتيل",
+          year: "٢٠٢٥",
+          title: "لوحة تحكم لتتبع الطلبات",
+          desc: "لوحة واحدة بتجمع الطلبات من تلات قنوات، وقلّلت وقت المتابعة اليومي من ساعتين لعشرين دقيقة.",
+          tags: ["Next.js", "تصميم داشبورد"],
+          image: "/images/work-nile-dashboard.jpg",
+          alt: "شاشتين بيعرضوا لوحة تحكم فيها أرقام ومبيعات",
+        },
+        {
+          group: "ui",
+          client: "مدار كلينكس",
+          year: "٢٠٢٥",
+          title: "موقع حجز مواعيد للعيادات",
+          desc: "حجز أونلاين مع تأكيد تلقائي على واتساب، والاستقبال بقى بيستقبل ٤٠٪ مكالمات أقل.",
+          tags: ["Next.js", "WhatsApp API"],
+          image: "/images/work-madar-booking.jpg",
+          alt: "لابتوب على ترابيزة بيعرض صفحة موقع حجز",
+        },
+        {
+          group: "marketing",
+          client: "زيتون فودز",
+          year: "٢٠٢٤",
+          title: "حملة إطلاق منتج على السوشيال",
+          desc: "٢٤ محتوى في ٦ أسابيع، والحملة وصلت لـ ١٨٠ ألف حساب في مصر والسعودية.",
+          tags: ["سوشيال ميديا", "محتوى"],
+          image: "/images/work-zaytoun-campaign.jpg",
+          alt: "إيدين بيمسكوا موبايل بيعرض صور منتج",
+        },
+        {
+          group: "marketing",
+          client: "صحارى لوجستيكس",
+          year: "٢٠٢٤",
+          title: "تقرير أداء ومتابعة الحملات",
+          desc: "تقرير شهري واحد بيوضّح كل قناة لوحدها، ووفّر على الفريق ٣ ساعات تجميع أرقام كل شهر.",
+          tags: ["تحليلات", "تقارير"],
+          image: "/images/work-sahara-analytics.jpg",
+          alt: "لابتوب وتابلت بيعرضوا رسوم بيانية وتقارير",
+        },
+        {
+          group: "branding",
+          client: "بوابة باي",
+          year: "٢٠٢٤",
+          title: "هوية بصرية كاملة",
+          desc: "لوجو ونظام ألوان وخطوط ودليل استخدام، واتطبقت على التطبيق والموقع والمطبوعات.",
+          tags: ["هوية", "دليل استخدام"],
+          image: "/images/work-bawaba-brand.jpg",
+          alt: "نوتة فيها رسم مبدئي لواجهة وموبايل على مكتب",
+        },
+        {
+          group: "branding",
+          client: "منت ستوديو",
+          year: "٢٠٢٣",
+          title: "نظام تصميم لموقع محتوى",
+          desc: "مكتبة مكوّنات موحّدة خلّت نشر صفحة جديدة ياخد دقايق بدل يوم كامل.",
+          tags: ["Design system", "Web"],
+          image: "/images/work-mint-system.jpg",
+          alt: "أوراق ويرفريم مرسومة بالقلم على ترابيزة",
+        },
       ],
     },
     testimonial: {
-      // [placeholder] the quote, the name and the role
       quote:
-        "نص الشهادة هنا: كلام العميل عن الشغل اللي اتسلّم والنتيجة اللي وصلها.",
-      name: "اسم العميل",
-      role: "المسمى الوظيفي · اسم الشركة",
+        "كنا بنقضي يوم كامل كل أسبوع في تجميع الطلبات من تلات أنظمة. سريع عملوا لوحة واحدة، والأسبوع اللي فات خلّصنا الشغل ده في نص ساعة.",
+      name: "منى عبد الرحمن",
+      role: "المؤسِّسة · نايل ريتيل",
+      avatar: "/images/avatar-mona.jpg",
+      avatarAlt: "صورة منى عبد الرحمن",
       counter: "٠١ / ٠٥",
     },
     faq: {
@@ -104,11 +174,31 @@ export const landing = {
       title: "من المدونة",
       body: "أفكار وملاحظات من الشغل.",
       more: "شوف المزيد",
-      // [placeholder] article titles and excerpts
       items: [
-        { read: "٥ دقايق قراءة", title: "عنوان المقال", body: "وصف قصير للمقال في سطرين." },
-        { read: "٥ دقايق قراءة", title: "عنوان المقال", body: "وصف قصير للمقال في سطرين." },
-        { read: "٥ دقايق قراءة", title: "عنوان المقال", body: "وصف قصير للمقال في سطرين." },
+        {
+          read: "٧ دقايق قراءة",
+          date: "١٨ نوفمبر ٢٠٢٥",
+          title: "شات بوت بـ RAG: إمتى يستاهل وإمتى لأ",
+          body: "إمتى البوت بيرد على عملائك أحسن من الفورم، وإمتى بيبقى مصروف على الفاضي. بالأرقام.",
+          image: "/images/blog-rag-chatbot.jpg",
+          alt: "وجه مكوّن من خطوط بيانات ملوّنة",
+        },
+        {
+          read: "٤ دقايق قراءة",
+          date: "٢ نوفمبر ٢٠٢٥",
+          title: "من الفكرة للتسليم في تلات خطوات",
+          body: "إزاي بنقسّم أي مشروع لمراحل قصيرة، وإيه اللي بيوصلك في آخر كل مرحلة.",
+          image: "/images/blog-process.jpg",
+          alt: "إيدين متجمّعة فوق ترابيزة عليها نوتة ولابتوب",
+        },
+        {
+          read: "٦ دقايق قراءة",
+          date: "١٤ أكتوبر ٢٠٢٥",
+          title: "قبل التسليم: إزاي بنختبر الصفحة",
+          body: "قائمة الاختبار اللي بنمشي عليها قبل أي إطلاق، وأكتر ٥ أخطاء بنلاقيها كل مرة.",
+          image: "/images/blog-testing.jpg",
+          alt: "شاشة فيها كود مكتوب بلون فاتح",
+        },
       ],
     },
     cta: { title: "جاهز تشتغل معانا؟", primary: "ابدأ الآن" },
@@ -134,9 +224,12 @@ export const landing = {
           ],
         },
       ],
-      // [placeholder] contact details
-      contact: { title: "تواصل", phone: "0100 000 0000", email: "hello@example.com", address: "العنوان هنا، القاهرة" },
-      // [placeholder] social labels
+      contact: {
+        title: "تواصل",
+        phone: "0100 123 4567",
+        email: "hello@sari3.com",
+        address: "٧ شارع البطل أحمد عبد العزيز، المهندسين، الجيزة",
+      },
       socials: ["فيسبوك", "واتساب", "إنستجرام", "لينكدإن"],
       rights: "© ٢٠٢٦ سريع",
     },
@@ -172,36 +265,111 @@ export const landing = {
     },
     trust: {
       label: "Trusted by teams we are proud of",
-      logos: ["Client logo", "Client logo", "Client logo"],
+      logos: [
+        { slug: "nile", name: "Nile Retail" },
+        { slug: "sahara", name: "Sahara Logistics" },
+        { slug: "bawaba", name: "Bawaba Pay" },
+        { slug: "zaytoun", name: "Zaytoun Foods" },
+        { slug: "madar", name: "Madar Clinics" },
+      ],
     },
     value: {
       title: "Provide the best service with out of the box ideas",
       body: "A full stack team working across Egypt and the Arab world: web, mobile, AI, automation and RAG. We turn time-consuming work into digital solutions that run on their own.",
-      stat: { value: "920+", label: "Projects delivered", avatars: 4, more: "+12" },
+      stat: {
+        value: "920+",
+        label: "Projects delivered",
+        avatars: [
+          "/images/avatar-1.jpg",
+          "/images/avatar-2.jpg",
+          "/images/avatar-3.jpg",
+          "/images/avatar-4.jpg",
+        ],
+        avatarsAlt: "Team member",
+        more: "+12",
+      },
       panel: { label: "How we work", cta: "Watch the video" },
     },
     work: {
       eyebrow: "Our work",
       title: "Work we are proud of",
       filters: [
-        { key: "all", label: "All work", count: 20 },
-        { key: "ui", label: "UI-UX design", count: 10 },
-        { key: "marketing", label: "Digital marketing", count: 5 },
-        { key: "branding", label: "Branding", count: 5 },
+        { key: "all", label: "All work", count: 6 },
+        { key: "ui", label: "UI-UX design", count: 2 },
+        { key: "marketing", label: "Digital marketing", count: 2 },
+        { key: "branding", label: "Branding", count: 2 },
       ],
       thumb: { label: "See details" },
       items: [
-        { group: "ui", client: "Client name", year: "2025", title: "Project title" },
-        { group: "marketing", client: "Client name", year: "2024", title: "Project title" },
-        { group: "branding", client: "Client name", year: "2024", title: "Project title" },
-        { group: "ui", client: "Client name", year: "2023", title: "Project title" },
+        {
+          group: "ui",
+          client: "Nile Retail",
+          year: "2025",
+          title: "Order tracking dashboard",
+          desc: "One dashboard pulling orders from three channels, cutting daily follow-up from two hours to twenty minutes.",
+          tags: ["Next.js", "Dashboard UI"],
+          image: "/images/work-nile-dashboard.jpg",
+          alt: "Two monitors showing a sales and orders dashboard",
+        },
+        {
+          group: "ui",
+          client: "Madar Clinics",
+          year: "2025",
+          title: "Clinic booking website",
+          desc: "Online booking with automatic WhatsApp confirmation, so reception now takes 40% fewer calls.",
+          tags: ["Next.js", "WhatsApp API"],
+          image: "/images/work-madar-booking.jpg",
+          alt: "Laptop on a desk showing a booking page",
+        },
+        {
+          group: "marketing",
+          client: "Zaytoun Foods",
+          year: "2024",
+          title: "Social launch campaign",
+          desc: "24 posts in 6 weeks, reaching 180,000 accounts across Egypt and Saudi Arabia.",
+          tags: ["Social", "Content"],
+          image: "/images/work-zaytoun-campaign.jpg",
+          alt: "Hands holding a phone showing product photos",
+        },
+        {
+          group: "marketing",
+          client: "Sahara Logistics",
+          year: "2024",
+          title: "Campaign performance reporting",
+          desc: "One monthly report covering every channel separately, saving the team 3 hours of number-crunching each month.",
+          tags: ["Analytics", "Reporting"],
+          image: "/images/work-sahara-analytics.jpg",
+          alt: "Laptop and tablet showing charts and reports",
+        },
+        {
+          group: "branding",
+          client: "Bawaba Pay",
+          year: "2024",
+          title: "Full visual identity",
+          desc: "Logo, colour and type system plus a usage guide, rolled out across the app, the site and print.",
+          tags: ["Identity", "Brand guide"],
+          image: "/images/work-bawaba-brand.jpg",
+          alt: "Notebook with a sketched interface next to a phone",
+        },
+        {
+          group: "branding",
+          client: "Mint Studio",
+          year: "2023",
+          title: "Design system for a content site",
+          desc: "A shared component library that took publishing a new page from a full day down to minutes.",
+          tags: ["Design system", "Web"],
+          image: "/images/work-mint-system.jpg",
+          alt: "Hand-drawn wireframes on paper across a table",
+        },
       ],
     },
     testimonial: {
       quote:
-        "Testimonial text goes here: what the client said about the work and the result.",
-      name: "Client name",
-      role: "Role · Company name",
+        "We used to lose a full day every week collecting orders from three systems. Sari3 built one dashboard, and last week we finished that work in half an hour.",
+      name: "Mona Abdelrahman",
+      role: "Founder · Nile Retail",
+      avatar: "/images/avatar-mona.jpg",
+      avatarAlt: "Portrait of Mona Abdelrahman",
       counter: "01 / 05",
     },
     faq: {
@@ -227,9 +395,30 @@ export const landing = {
       body: "Ideas and notes from the work.",
       more: "See more",
       items: [
-        { read: "5 min read", title: "Article title", body: "A short description of the article in two lines." },
-        { read: "5 min read", title: "Article title", body: "A short description of the article in two lines." },
-        { read: "5 min read", title: "Article title", body: "A short description of the article in two lines." },
+        {
+          read: "7 min read",
+          date: "18 November 2025",
+          title: "A RAG chatbot: when it pays off and when it does not",
+          body: "When a bot answers your customers better than a form, and when it is money down the drain. With numbers.",
+          image: "/images/blog-rag-chatbot.jpg",
+          alt: "A face made of coloured data lines",
+        },
+        {
+          read: "4 min read",
+          date: "2 November 2025",
+          title: "From idea to delivery in three steps",
+          body: "How we split any project into short stages, and what lands in your hands at the end of each one.",
+          image: "/images/blog-process.jpg",
+          alt: "Hands stacked over a table with a notebook and laptop",
+        },
+        {
+          read: "6 min read",
+          date: "14 October 2025",
+          title: "Before launch: how we test a page",
+          body: "The checklist we run before any release, and the five mistakes we still find every time.",
+          image: "/images/blog-testing.jpg",
+          alt: "A screen showing highlighted code",
+        },
       ],
     },
     cta: { title: "Ready to work with us?", primary: "Get started" },
@@ -255,7 +444,12 @@ export const landing = {
           ],
         },
       ],
-      contact: { title: "Contact", phone: "0100 000 0000", email: "hello@example.com", address: "Address here, Cairo" },
+      contact: {
+        title: "Contact",
+        phone: "0100 123 4567",
+        email: "hello@sari3.com",
+        address: "7 El Batal Ahmed Abdel Aziz St, Mohandessin, Giza",
+      },
       socials: ["Facebook", "WhatsApp", "Instagram", "LinkedIn"],
       rights: "© 2026 Sari3",
     },
