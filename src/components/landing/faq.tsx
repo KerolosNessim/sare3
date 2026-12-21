@@ -3,41 +3,40 @@
 import { useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { Reveal } from "@/components/motion/reveal";
-import type { Dictionary } from "@/i18n/get-dictionary";
+import type { LandingContent } from "@/content/landing";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
-export function Faq({ dict }: { dict: Dictionary }) {
+export function Faq({ content }: { content: LandingContent }) {
   const reduce = useReducedMotion();
   const [open, setOpen] = useState(0);
+  const faq = content.faq;
 
   return (
     <section id="faq" className="mx-auto max-w-site px-6 py-16 md:py-20">
       <div className="grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-14">
         <Reveal>
-          <h2 className="font-display text-[34px] leading-[1.25] font-bold md:text-[40px]">
-            {dict.faq.title}
-          </h2>
-          <p className="mt-4 max-w-sm text-[15px] text-muted">{dict.faq.body}</p>
+          <h2 className="font-display text-[34px] leading-[1.25] font-bold md:text-[40px]">{faq.title}</h2>
+          <p className="mt-4 max-w-sm text-[15px] text-muted">{faq.body}</p>
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <a
               href="#contact"
               className="inline-flex items-center rounded-btn bg-lime px-5 py-3 text-[15px] font-bold text-night transition-colors hover:bg-lime-hover"
             >
-              {dict.faq.primary}
+              {faq.primary}
             </a>
             <a
-              href="#services"
+              href="#work"
               className="inline-flex items-center rounded-btn border border-olive px-5 py-3 text-[15px] font-semibold text-ink transition-colors hover:border-lime hover:text-lime"
             >
-              {dict.faq.secondary}
+              {faq.secondary}
             </a>
           </div>
         </Reveal>
 
         <Reveal delay={0.08}>
           <ul className="divide-y divide-olive/50 border-y border-olive/50">
-            {dict.faq.items.map((item, i) => {
+            {faq.items.map((item, i) => {
               const isOpen = open === i;
               return (
                 <li key={item.q}>

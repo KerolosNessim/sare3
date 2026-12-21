@@ -1,21 +1,18 @@
-import type { Dictionary } from "@/i18n/get-dictionary";
+import type { LandingContent } from "@/content/landing";
 
-/**
- * The template's client-logo strip. sare3 has no client wordmarks to show and we
- * do not invent any, so the same slot carries the service list from the brand doc.
- */
-export function ServiceStrip({ dict }: { dict: Dictionary }) {
+/** The template's client-logo strip. Wordmarks are placeholders from src/content/landing.ts. */
+export function ServiceStrip({ content }: { content: LandingContent }) {
   return (
     <section className="border-y border-olive/40">
-      <div className="mx-auto flex max-w-site flex-col gap-4 px-6 py-7 md:flex-row md:items-center md:gap-10">
-        <p className="shrink-0 text-[13px] font-semibold text-muted">{dict.strip.label}</p>
-        <ul className="flex flex-wrap items-center gap-x-8 gap-y-3 text-[15px] font-semibold text-ink/85">
-          {dict.strip.items.map((item, i) => (
-            <li key={item} className="flex items-center gap-8">
-              <span>{item}</span>
-              {i < dict.strip.items.length - 1 ? (
-                <span aria-hidden className="h-1 w-1 rounded-full bg-lime/70" />
-              ) : null}
+      <div className="mx-auto flex max-w-site flex-col gap-5 px-6 py-7 md:flex-row md:items-center md:justify-between">
+        <p className="shrink-0 text-[13px] font-semibold text-muted">{content.trust.label}</p>
+        <ul className="flex flex-wrap items-center gap-3 md:gap-4">
+          {content.trust.logos.map((logo, i) => (
+            <li
+              key={i}
+              className="flex h-11 items-center rounded-btn border border-olive/60 px-6 text-[15px] font-semibold text-muted"
+            >
+              {logo}
             </li>
           ))}
         </ul>

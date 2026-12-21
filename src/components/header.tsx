@@ -5,18 +5,13 @@ import Link from "next/link";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { Logo } from "./logo";
 import type { Locale } from "@/i18n/config";
-import type { Dictionary } from "@/i18n/get-dictionary";
+import type { LandingContent } from "@/content/landing";
 
-export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
+export function Header({ locale, content }: { locale: Locale; content: LandingContent }) {
   const other: Locale = locale === "ar" ? "en" : "ar";
   const reduce = useReducedMotion();
   const [open, setOpen] = useState(false);
-  const links = [
-    { href: "#services", label: dict.nav.services },
-    { href: "#work", label: dict.nav.work },
-    { href: "#how", label: dict.nav.how },
-    { href: "#faq", label: dict.nav.faq },
-  ];
+  const links = content.nav.links;
 
   return (
     <header className="sticky top-0 z-50 border-b border-olive/50 bg-night/85 backdrop-blur">
@@ -40,26 +35,21 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
             lang={other}
             className="hidden text-[14px] font-semibold text-muted transition-colors hover:text-ink sm:block"
           >
-            {dict.nav.switchLabel}
+            {content.nav.switchLabel}
           </Link>
           <a
             href="#contact"
             className="hidden rounded-pill border border-olive px-5 py-2.5 text-[14px] font-bold text-ink transition-colors hover:border-lime hover:text-lime sm:block"
           >
-            {dict.nav.start}
+            {content.nav.start}
           </a>
           <a
             href="#contact"
-            aria-label={dict.nav.contact}
+            aria-label={content.nav.contact}
             className="flex h-10 w-10 items-center justify-center rounded-full bg-lime text-night transition-colors hover:bg-lime-hover"
           >
             <svg viewBox="0 0 24 24" fill="none" aria-hidden className="h-4 w-4">
-              <path
-                d="M4 6h16v12H4z"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinejoin="round"
-              />
+              <path d="M4 6h16v12H4z" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
               <path d="m4 7 8 6 8-6" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
             </svg>
           </a>
@@ -67,7 +57,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
             type="button"
             onClick={() => setOpen((v) => !v)}
             aria-expanded={open}
-            aria-label={dict.nav.menu}
+            aria-label={content.nav.menu}
             className="flex h-10 w-10 items-center justify-center rounded-full border border-olive text-ink lg:hidden"
           >
             <svg viewBox="0 0 24 24" fill="none" aria-hidden className="h-4 w-4">
@@ -109,7 +99,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
                 lang={other}
                 className="rounded-btn px-2 py-3 text-muted hover:bg-surface hover:text-ink"
               >
-                {dict.nav.switchLabel}
+                {content.nav.switchLabel}
               </Link>
             </nav>
           </motion.div>

@@ -3,30 +3,32 @@ import { Hero } from "@/components/landing/hero";
 import { ServiceStrip } from "@/components/landing/service-strip";
 import { ValueBand } from "@/components/landing/value-band";
 import { WorkSection } from "@/components/landing/work-section";
-import { BrandStatement } from "@/components/landing/brand-statement";
+import { Testimonial } from "@/components/landing/testimonial";
 import { Faq } from "@/components/landing/faq";
-import { TaskCards } from "@/components/landing/task-cards";
+import { BlogCards } from "@/components/landing/blog-cards";
 import { CtaBand } from "@/components/landing/cta-band";
 import { Footer } from "@/components/landing/footer";
-import { getDictionary, getLocale } from "@/i18n/get-dictionary";
+import { landing } from "@/content/landing";
+import { getLocale } from "@/i18n/get-dictionary";
 
 export default async function Home() {
-  const [locale, dict] = await Promise.all([getLocale(), getDictionary()]);
+  const locale = await getLocale();
+  const content = landing[locale];
 
   return (
     <>
-      <Header locale={locale} dict={dict} />
+      <Header locale={locale} content={content} />
       <main>
-        <Hero dict={dict} />
-        <ServiceStrip dict={dict} />
-        <ValueBand dict={dict} />
-        <WorkSection dict={dict} />
-        <BrandStatement dict={dict} />
-        <Faq dict={dict} />
-        <TaskCards dict={dict} />
-        <CtaBand dict={dict} />
+        <Hero content={content} />
+        <ServiceStrip content={content} />
+        <ValueBand content={content} />
+        <WorkSection content={content} />
+        <Testimonial content={content} />
+        <Faq content={content} />
+        <BlogCards content={content} />
+        <CtaBand content={content} />
       </main>
-      <Footer locale={locale} dict={dict} />
+      <Footer locale={locale} content={content} />
     </>
   );
 }
