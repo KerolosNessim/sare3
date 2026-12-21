@@ -5,7 +5,7 @@ export function CtaBand({ content }: { content: LandingContent }) {
   return (
     <section id="contact" className="mx-auto max-w-site px-6 pb-16">
       <Reveal>
-        <div className="dot-grid relative overflow-hidden rounded-card border border-olive bg-olive px-6 py-14 md:px-14">
+        <div className="dot-grid relative overflow-hidden rounded-card border border-olive bg-band px-6 py-14 text-band-fg md:px-14">
           <div className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
             <h2 className="font-display text-[34px] leading-[1.25] font-bold md:text-[46px]">
               {content.cta.title}
@@ -14,7 +14,7 @@ export function CtaBand({ content }: { content: LandingContent }) {
                 destination. Add the email / form URL in src/content/landing.ts. */}
             <button
               type="button"
-              className="inline-flex shrink-0 items-center gap-3 rounded-btn bg-lime px-6 py-4 text-[15px] font-bold text-night transition-colors hover:bg-lime-hover"
+              className="inline-flex shrink-0 items-center gap-3 rounded-btn bg-lime px-6 py-4 text-[15px] font-bold text-on-lime transition-colors hover:bg-lime-hover"
             >
               {content.cta.primary}
               <svg viewBox="0 0 24 24" fill="none" aria-hidden className="h-4 w-4 rtl:rotate-180">

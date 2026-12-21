@@ -41,7 +41,7 @@ export function Hero({ content }: { content: LandingContent }) {
           <motion.div {...rise(0.18)} className="mt-9 flex flex-wrap items-center gap-5">
             <a
               href="#contact"
-              className="group inline-flex items-center gap-3 rounded-btn bg-lime px-6 py-3.5 font-bold text-night transition-colors hover:bg-lime-hover"
+              className="group inline-flex items-center gap-3 rounded-btn bg-lime px-6 py-3.5 font-bold text-on-lime transition-colors hover:bg-lime-hover"
             >
               {hero.primary}
               <ArrowIcon className="h-4 w-4 transition-transform group-hover:-translate-x-1 rtl:rotate-180" />
@@ -69,7 +69,7 @@ export function Hero({ content }: { content: LandingContent }) {
               <a
                 href="#work"
                 aria-label={hero.circleCta}
-                className="absolute -bottom-1 -left-1 flex h-14 w-14 items-center justify-center rounded-full bg-lime text-night transition-colors hover:bg-lime-hover"
+                className="absolute -bottom-1 -left-1 flex h-14 w-14 items-center justify-center rounded-full bg-lime text-on-lime transition-colors hover:bg-lime-hover"
               >
                 <ArrowIcon className="h-5 w-5 rtl:rotate-180" />
               </a>
@@ -80,7 +80,7 @@ export function Hero({ content }: { content: LandingContent }) {
             {...rise(0.22)}
             className="col-span-12 flex flex-col justify-between rounded-card border border-olive/60 bg-surface p-6 sm:col-span-5"
           >
-            <p dir="ltr" className="text-[34px] font-bold whitespace-nowrap text-lime">{hero.stat.value}</p>
+            <p dir="ltr" className="text-[34px] font-bold whitespace-nowrap text-lime-ink">{hero.stat.value}</p>
             <p className="mt-1 text-[14px] text-muted">{hero.stat.label}</p>
             <div className="relative mt-5 h-1.5 w-full rounded-pill bg-olive/70">
               <motion.div

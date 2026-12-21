@@ -18,6 +18,14 @@
   --color-ink: #f3f5ee; /* main text on dark */
   --color-muted: #a9b0a3; /* secondary text */
 
+  /* Fixed in both themes */
+  --color-on-lime: #0a0c09; /* text/icons on a lime surface */
+  --color-band: #2d3f0e; /* CTA band: stays olive in light mode */
+  --color-band-fg: #f3f5ee;
+
+  /* Accent used as text. Flips to a darker lime on light for contrast. */
+  --color-lime-ink: #8cb31d;
+
   --font-display: var(--font-ruqaa), serif; /* >= 36px only */
   --font-sans: var(--font-plex), Tahoma, sans-serif;
 
@@ -29,6 +37,21 @@
 
 html {
   background: var(--color-night);
+}
+
+/*
+ * Light mode. Opt-in only: dark stays the brand default (docs/BRAND.md) and the
+ * page ships dark until the visitor flips the toggle. Only token values change
+ * here, so layout, copy and component markup stay identical in both themes.
+ */
+[data-theme="light"] {
+  color-scheme: light;
+  --color-night: #f3f5ee; /* page background */
+  --color-surface: #ffffff; /* cards */
+  --color-ink: #0a0c09; /* main text */
+  --color-muted: #5b6355; /* secondary text: 5.6:1 on #f3f5ee */
+  --color-lime-hover: #7d9f18;
+  --color-lime-ink: #4a5f0f; /* lime used as text on light: 6.4:1 */
 }
 
 body {
@@ -58,4 +81,18 @@ body {
 @utility dot-grid {
   background-image: radial-gradient(var(--color-olive) 1.5px, transparent 1.5px);
   background-size: 22px 22px;
+}
+
+/* The logo SVGs have their colour baked in, so one file per theme is rendered
+   and CSS shows the matching one. Dark stays the default. */
+.theme-on-light {
+  display: none;
+}
+
+[data-theme="light"] .theme-on-light {
+  display: block;
+}
+
+[data-theme="light"] .theme-on-dark {
+  display: none;
 }

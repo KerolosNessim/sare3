@@ -37,9 +37,20 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
     <html
       lang={valid}
       dir={dirOf(valid)}
+      data-theme="dark"
       className={`${ruqaa.variable} ${plex.variable}`}
     >
-      <body>{children}</body>
+      <body>
+        <script
+          // Applies the saved theme before paint so a light-mode visitor does
+          // not get a dark flash. Dark stays the default.
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{if(localStorage.getItem('sare3-theme')==='light'){document.documentElement.dataset.theme='light'}}catch(e){}",
+          }}
+        />
+        {children}
+      </body>
     </html>
   );
 }

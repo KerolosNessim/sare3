@@ -17,7 +17,7 @@ export function WorkSection({ content }: { content: LandingContent }) {
     <section id="services" className="border-y border-olive/40 bg-surface/30">
       <div className="mx-auto max-w-site px-6 py-20 md:py-24">
         <Reveal className="mx-auto max-w-2xl text-center">
-          <p className="text-[13px] font-semibold text-lime">{work.eyebrow}</p>
+          <p className="text-[13px] font-semibold text-lime-ink">{work.eyebrow}</p>
           <h2 className="mt-3 font-display text-[34px] leading-[1.25] font-bold md:text-[42px]">
             {work.title}
           </h2>
@@ -34,12 +34,12 @@ export function WorkSection({ content }: { content: LandingContent }) {
                 aria-pressed={on}
                 className={`inline-flex items-center gap-2 rounded-pill border px-4 py-2 text-[14px] font-semibold transition-colors ${
                   on
-                    ? "border-lime bg-lime text-night"
-                    : "border-olive text-ink/85 hover:border-lime/70 hover:text-lime"
+                    ? "border-lime bg-lime text-on-lime"
+                    : "border-olive text-ink/85 hover:border-lime/70 hover:text-lime-ink"
                 }`}
               >
                 {f.label}
-                <span className={`text-[12px] ${on ? "text-night/70" : "text-muted"}`}>{f.count}</span>
+                <span className={`text-[12px] ${on ? "text-on-lime/70" : "text-muted"}`}>{f.count}</span>
               </button>
             );
           })}
@@ -50,7 +50,7 @@ export function WorkSection({ content }: { content: LandingContent }) {
             <div className="dot-grid relative flex aspect-square w-full items-center justify-center rounded-full border border-olive bg-night">
               <a
                 href="#contact"
-                className="rounded-pill bg-lime px-5 py-2.5 text-[14px] font-bold text-night transition-colors hover:bg-lime-hover"
+                className="rounded-pill bg-lime px-5 py-2.5 text-[14px] font-bold text-on-lime transition-colors hover:bg-lime-hover"
               >
                 {work.thumb.label}
               </a>
@@ -77,7 +77,7 @@ export function WorkSection({ content }: { content: LandingContent }) {
                   <h3 className="mt-6 text-[19px] font-bold">{item.title}</h3>
                   <span
                     aria-hidden
-                    className="mt-6 flex h-10 w-10 shrink-0 self-start aspect-square items-center justify-center rounded-full border border-olive text-ink transition-colors group-hover:border-lime group-hover:bg-lime group-hover:text-night"
+                    className="mt-6 flex h-10 w-10 shrink-0 self-start aspect-square items-center justify-center rounded-full border border-olive text-ink transition-colors group-hover:border-lime group-hover:bg-lime group-hover:text-on-lime"
                   >
                     <svg viewBox="0 0 24 24" fill="none" className="h-4 w-4 rtl:rotate-180">
                       <path

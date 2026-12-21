@@ -13,7 +13,7 @@ export function BlogCards({ content }: { content: LandingContent }) {
             <h2 className="text-[24px] font-bold md:text-[28px]">{blog.title}</h2>
             <p className="mt-2 text-[15px] text-muted">{blog.body}</p>
           </div>
-          <a href="#contact" className="text-[14px] font-semibold text-lime hover:underline">
+          <a href="#contact" className="text-[14px] font-semibold text-lime-ink hover:underline">
             {blog.more}
           </a>
         </div>
